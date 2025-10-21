@@ -1,0 +1,23 @@
+name: compass-integration-for-organization
+id: ari:cloud:compass:e5d90fc6-9e30-42ef-bc54-bbadd0cb994e:component/c2d938c9-5e25-40fb-b57a-e45d1b6456ca/1812eb86-d2ac-47c6-9bbc-95ae6229c30c
+description: Repository to test compass integration for organization
+configVersion: 1
+typeId: SERVICE
+ownerId: ari:cloud:identity::team/67475e7e-6193-4f1d-8e25-548130692086
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/lohan-organization/compass-integration-for-organization
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields:
+  - name: 00 - Compass Webhook Enable
+    type: single_select
+    value: null
+  - name: HyperCare
+    type: single_select
+    value: null
